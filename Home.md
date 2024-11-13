@@ -16,7 +16,21 @@ dataBase.py | Tietokantayhteydet
 
 ![Nimetön kaavio drawio](https://github.com/user-attachments/assets/a35cf896-819d-4656-b7cc-f015c6d2dcb5)
 
+_Kuvassa sovelluksen riippuvuusmalli. PyQT6-kirjasto on korvattu lopullisessa versiossa **PySide6**-kirjastolla._
+
 ## Tarvittavat kirjastot
-Sovellus käyttää sekä Pythonin sisäisiä kirjastoja, että erikseen ladattavia ulkoisia kirjastoja. Tärkeimmät ulkoiset kirjastot ovat `PyQt6`
+Sovellus käyttää sekä Pythonin sisäisiä kirjastoja, että erikseen ladattavia ulkoisia kirjastoja. Tärkeimmät ulkoiset kirjastot ovat `PySide6`
 
 > :reminder_ribbon: Muista aina, kun lisäät ulkoisen kirjaston `pip install`-komennolla, päivittää myös `requirements,txt` tiedosto komennolla `pip freeze` > requirements,txt.
+
+# Dokumentaatio ja muut lähteet
+
+Seuraavassa taulukossa on joitakin sivustoja ja repositorioita, joista löytyy tietoa käytettävistä työkaluista
+
+| Linkki | Sisältö |
+|---|---|
+https://wiki.qt.io/Qt_for_Python | PySide6:n viralliset Wiki-sivut
+
+
+
+
