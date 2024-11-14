@@ -33,4 +33,3 @@ https://wiki.qt.io/Qt_for_Python | PySide6:n viralliset Wiki-sivut
 
 
 
-
