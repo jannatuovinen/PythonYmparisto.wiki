@@ -13,3 +13,5 @@ def beautifyFirstName(self):
 
 
 ![Rakenne(elements yms)](https://github.com/jannatuovinen/PythonYmparisto/blob/dev-code128B/Docs/Pictures/Untitled%20Diagram.drawio.png)
+
+![Lambda](https://github.com/jannatuovinen/PythonYmparisto/blob/dev-code128B/Docs/Pictures/SignalSlotLambda.drawio.png)
